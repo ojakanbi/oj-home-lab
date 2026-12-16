@@ -17,4 +17,4 @@ Set up the pi micro sd card headless via my mac os
 
 - removed and plugged it in the pi5
 - ssh and pinged to test connection = good 
--  
+
